@@ -22,4 +22,4 @@ POST             | api/services-search      | Create new service based in the pa
 PUT              | api/services-search/id   | Update the requested company based in the parameters tables
 
 
-[← Configuration](https://github.com/rlacerda83/address-search-microservice/wiki/Configuration) | [Company Services Management →](https://github.com/rlacerda83/address-search-microservice/wiki/Company Services Management)
+[← Configuration](https://github.com/rlacerda83/address-search-microservice/wiki/Configuration) | [Company Services Management →](https://github.com/rlacerda83/address-search-microservice/wiki/Countries Management)
