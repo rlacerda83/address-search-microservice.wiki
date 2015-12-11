@@ -35,4 +35,4 @@ This package uses MongoDB as database.
 ### Cache
 This package uses the Elocache, so you will need memcached or Redis. See more details at this [link](https://github.com/rlacerda83/lumem-elocache/wiki).
 
-[Configuration →](https://github.com/rlacerda83/lumen-shipment-service/wiki/Configuration)
+[Configuration →](https://github.com/rlacerda83/address-search-microservice/wiki/Configuration)
