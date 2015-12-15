@@ -28,4 +28,9 @@ This package uses MongoDB as database.
 ### Cache
 This package uses the Elocache, so you will need memcached or Redis. See more details at this [link](https://github.com/rlacerda83/lumem-elocache/wiki).
 
+### Virtual host
+Setup the virtual host:
+- [NGINX] (http://laravel-recipes.com/recipes/26/creating-a-nginx-virtualhost)
+- [Apache] (http://laravel-recipes.com/recipes/25/creating-an-apache-virtualhost)
+
 [Configuration →](https://github.com/rlacerda83/address-search-microservice/wiki/Configuration)
